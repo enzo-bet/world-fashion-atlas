@@ -47,7 +47,7 @@
 "853832":[["know","tool",853832,"Galoshes",0]],
 "721941":[["know","tool",721941,"Geta",0]],
 "1520055":[["know","tool",1520055,"Valenki",0],["know","country",184,"Belarus",1],["know","country",212,"Ukraine",1]],
-"639686":[["know","tool",639686,"Baseball cap",0],["know","tool",15411420,"Velcro",1]],
+"639686":[["know","tool",639686,"Baseball cap",0],["know","tool",15411420,"Velcro",1],["trades","fastener",15411420,"Velcro",1]],
 "163733":[["know","tool",163733,"Pickelhaube",0],["know","country",34,"Sweden",1],["know","country",298,"Chile",1],["know","country",750,"Bolivia",1],["know","country",739,"Colombia",1],["know","tool",767924,"Stahlhelm",2]],
 "767924":[["know","tool",767924,"Stahlhelm",0],["know","tool",163733,"Pickelhaube",1],["know","period",361,"World War I",1],["history","period",361,"World War I",1],["know","period",362,"World War II",1],["history","period",362,"World War II",1],["know","empire",713750,"West Germany",1],["history","state",713750,"West Germany",1]],
 "204390":[["know","tool",204390,"Straw hat",0]],
